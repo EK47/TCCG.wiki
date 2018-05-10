@@ -16,3 +16,4 @@ Each level contains a randomly generated dungeon.
 * Lighting system
 * Gas and Fluid physics system
 * Heat system
+* Electrical System
