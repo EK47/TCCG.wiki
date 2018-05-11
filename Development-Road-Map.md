@@ -1,19 +1,16 @@
 # Development Road Map
 
-Each level contains a randomly generated dungeon.
+## Stage 1:
+### Estimated Time: 2 - 4 Months
 
-1. Game levels ( in order ):
-* Rainbow Dimension
-* Dark Dimension
-* Adventure Dimension
-* Boring Dimension
-* Duck Dimension
-* Chaos Dimension
-* Quiet Dimension
-* The Void
+This stage is the creation of the basic framework of the game. I have to develop the dungeon system, create items and effects, and lay the framework for the game systems.
 
-2. Game Systems:
-* Lighting system
-* Gas and Fluid physics system
-* Heat system
-* Electrical System
+## Stage 2:
+### Estimated Time: 2 - 6 Months
+
+This stage is the creation of the 'ASCII' art, and the implementation of the systems. It will also include the creation of a menu screen, and implementation of music. 
+
+## Stage 3:
+### Estimated Time: ???
+
+This stage is general additions to the game once the main game is finished. Free updates will always be available, with new items, characters, dimensions, and possibly new plots.
