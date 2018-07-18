@@ -12,4 +12,4 @@ Another interesting feature that I plan on adding is the heating system. The dun
 
 The fluid system will allow you to have different fluids, such as gas and liquid, to move around accurately. You could perform experiments on different creatures, or some other weird stuff!
 
-The lighting system won't be anything too special, just a normal lighting system.
+The lighting system will be dynamic lighting, and be connected to the electrical systems.
