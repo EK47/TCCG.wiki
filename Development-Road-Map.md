@@ -8,7 +8,7 @@ This stage is the creation of the basic framework of the game. I have to develop
 ## Stage 2:
 ### Estimated Time: 2 - 6 Months
 
-This stage is the creation of the 'ASCII' art, and the implementation of the systems. It will also include the creation of a menu screen, and implementation of music. 
+This stage is the creation of the 'ASCII' art, and the implementation of the systems. It will also include the creation of a menu screen, a fancy GUI, creation of lore elements, and expansions / improvements of existing systems.
 
 ## Stage 3:
 ### Estimated Time: ???
